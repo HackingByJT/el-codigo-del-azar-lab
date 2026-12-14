@@ -1,0 +1,32 @@
+Escaleras    /    Texas,,,,,
+Juego,Horario,Tipo,Frecuencia,Total,Proporción
+Pick 3,Mañana,Ascendente +1,27,4152,0.006502890173410405
+Pick 3,Mañana,Descendente −1,35,4152,0.008429672447013488
+Pick 3,Mañana,Iguales,41,4152,0.0098747591522158
+Pick 3,Mediodía,Ascendente +1,63,7710,0.008171206225680934
+Pick 3,Mediodía,Descendente −1,63,7710,0.008171206225680934
+Pick 3,Mediodía,Iguales,74,7710,0.00959792477302205
+Pick 3,Tarde,Ascendente +1,28,4152,0.00674373795761079
+Pick 3,Tarde,Descendente −1,37,4152,0.008911368015414258
+Pick 3,Tarde,Iguales,41,4152,0.0098747591522158
+Pick 3,Noche,Ascendente +1,97,10374,0.009350298823983035
+Pick 3,Noche,Descendente −1,84,10374,0.008097165991902834
+Pick 3,Noche,Iguales,100,10374,0.00963948332369385
+Pick 3,Global,Ascendente +1,215,26388,0.00814764286797029
+Pick 3,Global,Descendente −1,219,26388,0.008299226921327877
+Pick 3,Global,Iguales,256,26388,0.009701379414885554
+Daily 4,Mañana,Ascendente +1,5,4152,0.001204238921001927
+Daily 4,Mañana,Descendente −1,3,4152,0.000722543352601156
+Daily 4,Mañana,Iguales,3,4152,0.000722543352601156
+Daily 4,Mediodía,Ascendente +1,5,6012,0.00083166999334664
+Daily 4,Mediodía,Descendente −1,5,6012,0.00083166999334664
+Daily 4,Mediodía,Iguales,3,6012,0.000499001996007984
+Daily 4,Tarde,Ascendente +1,5,4152,0.001204238921001927
+Daily 4,Tarde,Descendente −1,6,4152,0.001445086705202312
+Daily 4,Tarde,Iguales,7,4152,0.001685934489402697
+Daily 4,Noche,Ascendente +1,3,6012,0.000499001996007984
+Daily 4,Noche,Descendente −1,8,6012,0.001330671989354624
+Daily 4,Noche,Iguales,6,6012,0.000998003992015968
+Daily 4,Global,Ascendente +1,18,20328,0.0008854781582054309
+Daily 4,Global,Descendente −1,22,20328,0.001082251082251082
+Daily 4,Global,Iguales,19,20328,0.0009346713892168437

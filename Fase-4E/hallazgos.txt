@@ -1,0 +1,46 @@
+A|Texas|Con un dólar y orden exacto, Pick 3 y Daily 4 devuelven en promedio 50 centavos bajo los pagos base.|Supone códigos uniformes, sin FIREBALL ni gastos.|3C|Texas|2-3
+A|Texas|Cubrir una vez cada código de Daily 4 cuesta 10.000 USD y paga 5.000 USD.|Ejemplo algebraico sin restricciones de compra.|3C|Texas|3
+A|Combinatoria|Elegir cinco de 50 y dos de 12 da 139.838.160 resultados equiprobables.|El cálculo presupone extracciones uniformes en dos conjuntos separados.|4A|Combinatoria|7-8
+A|Combinatoria|El modelo 6/49 con reintegro independiente de diez valores tiene el mismo denominador que 5/50 más 2/12.|No implica premios o precios equivalentes.|4A|Combinatoria|7-9
+A|Brasil|Seis aciertos entre 60 tienen probabilidad de uno entre 50.063.860 por combinación simple.|La fórmula no determina el reparto monetario.|3F|Brasil|2-4
+A|Colombia|Las ocho categorías excluyentes de Baloto suman una probabilidad de premio del 6,9533 %, incluyendo devolución.|Acuerdo 2 de 2025. El 50 % asignado al fondo es una magnitud distinta.|3F|Baloto|2-9
+A|Dominicana|Un par concreto de números distintos aparece en dos posiciones fijadas, en cualquier orden, con probabilidad 2/10.000.|Tres tómbolas independientes y uniformes. No sumar sucesos solapados para estimar la probabilidad de cobrar.|3F|RD|9-12
+A|Premios gratuitos|Si cada jugada devuelve en promedio E en efectivo y produce otra jugada con probabilidad q, su valor es E/(1−q).|Mismas condiciones en cada repetición, canje total y q inferior a uno.|3D|Cash Five|2-6
+A|Cash WinFall|La diferencia entre 425.640 y 400.000 USD equivale a un 6,41 % del desembolso.|Cálculo del ejemplo del inspector general, página 5. Excluye jugadas gratis.|3C|Auditoría|2
+B|Texas|Se examinaron 26.388 sorteos de Pick 3 y 20.328 de Daily 4, hasta el 12 de diciembre de 2026.|Separar horarios y preservar ceros iniciales.|4A|Texas|2-3
+B|Texas|Hubo 36 repeticiones exactas en 26.384 pares de Pick 3 y una en 20.324 pares de Daily 4.|Pares consecutivos dentro del mismo horario.|4A|Texas|2-3
+B|Inferencia|De 180 pruebas, 17 alcanzaron el umbral individual del 5 % y ninguna lo conservó tras Holm.|Análisis exploratorio. No prueba aleatoriedad perfecta.|4A|Inferencia|2-181
+B|Inferencia|La señal más extrema fue el cambio de grupo en la cuarta posición de Daily 4 por la tarde. El valor p ajustado fue 0,14376.|Dígitos bajos de 0 a 4 y altos de 5 a 9.|3B|Pruebas|2
+B|España|En 156 sorteos de 2025 el fondo representó el 55 % de las ventas y las adjudicaciones calculadas el 51,84 %.|Se sumaron premios unitarios por ganadores. No equivale al importe efectivamente reclamado.|3F|España|2-157
+B|España|La diferencia entre fondo y adjudicaciones se reduce a −363,72 EUR al restar la variación del bote y la desviación de reintegros.|Conciliación propia con saldo del 1 de enero de 2026. No atribuir el residuo.|3F|España|2-157
+B|Fútbol|En las dos ligas de 2024/25 ninguna de las ocho simulaciones originales de retorno tuvo saldo positivo.|Filtros y cuotas originales. Es un recuento de resultados del ensayo, no una ley sobre el fútbol.|3E|Finanzas|2-9
+B|Deportes|La referencia de mercado obtuvo menor pérdida logarítmica que los modelos propios en las cinco muestras de 4B.|Comparar solo partidos con cuota. No declarar superioridad estadística universal.|4B|Precisión|2-32
+B|Cobertura|La fecha exacta recuperó 38 partidos de MLB 2025 antes excluidos por ambigüedad.|Verificación de 19 pares con marcador repetido. La serie actualizada tiene 2.430 partidos.|4C|Cobertura|2-5
+B|Control temporal|En 12 perturbaciones, alterar marcadores desde el corte no cambió las probabilidades Elo hasta esa fecha inclusive.|Solo controla el cálculo temporal de MLB. No certifica horas de cotización.|4C|Temporal|2-13
+B|Calidad|La consolidación se corrigió retirando 18 filas de encabezados. Quedaron 305.685 filas analíticas.|Usar la copia 4A. No contar las filas como eventos independientes.|4A|Catálogo|2-57
+C|Cash WinFall|Con un fondo fijo de 2.443.383 USD, el cobro teórico por boleto de 2 USD cayó de 2,14 a 1,92 al pasar de 1,4 a 1,6 millones de boletos.|Ventas hipotéticas y apuestas independientes. No describe beneficios personales.|4A|Cash WinFall|3-4
+C|Cash WinFall|En el escenario de 1,4 millones de boletos, el grupo de 200.000 tuvo media ajustada de +28.173 USD y perdió dinero en el 36,82 % de las réplicas.|Sin costos ni impuestos. El promedio de pérdidas del peor 5 % fue de 329.398 USD.|4D|WinFall|6
+C|Cash WinFall|El beneficio medio ajustado pasó a +1.509 USD con 0,05 USD de gasto por boleto y tasa del 25 % sobre ganancia positiva.|Usar la media estratificada de 4D. Es distinto del estimador anterior de 3C.|4D|WinFall|8
+C|Dominicana|El retorno de la quiniela sería 71,8404 % pagando solo el premio mayor y 72 % sumando los premios.|Pagos 60, 8 y 4 por peso. La forma efectiva de liquidación requiere confirmación.|3F|RD|2-4
+C|Dominicana|Con pagos acumulables, el palé modelado devuelve 42 % en Loteka y 24 % en La Primera.|El par primera y tercera recibe 1.000 o 100 por peso, respectivamente. Ver RDP y PP.|3F|RD|9-12
+C|Dominicana|El retorno bruto hipotético del Loto Pool es 53,34 %.|Precio de 20 DOP. Premios secundarios de 1.000.000, 5.000 y 50 DOP sin reparto.|3F|RD|7
+C|Fiscalidad|Un premio individual de SELAE de 100.000 EUR dejaría 88.000 EUR tras aplicar un 20 % sobre el exceso de 40.000 EUR.|Ejemplo de apuesta elegible de al menos 0,50 EUR, sin cotitulares.|3F|Fiscalidad|7
+C|MLB|En 2025 el ROI simulado de Elo pasó de +6,08 % a +5,27 % tras ampliar la muestra.|Usar +5,27 % como cifra actualizada. El 6,08 % solo explica la búsqueda inicial.|4C|Puente 2025|2-6
+C|MLB|El ROI simulado de Bayes en 2025 pasó de +1,25 % a −0,05 % tras corregir fechas y cobertura.|Los ocho casos adicionales seleccionados perdieron 8,08 unidades en total.|4C|Puente 2025|7-11
+C|Selección|En la búsqueda original de 68 variantes, el p unilateral de Elo pasó de 0,0471 a 0,5940 al considerar el máximo.|Estimación con bloques semanales. No atribuir el valor p al ROI corregido.|4C|Familia|37
+C|MLB|Con precios de DraftKings en 2026, el retorno simulado fue −8,20 % para Elo y −2,01 % para Bayes.|Exploración con operador distinto, umbral del 15 % y costo del 1 %.|4B|Retorno|2-3
+C|NBA|Partiendo de 100 unidades, la regla fija se detuvo tras 665 de 845 selecciones con 0,18 disponibles.|Precios medios, liquidación por fecha y ausencia de crédito. No equivale a una cuenta real.|4D|Historia|11
+C|Riesgo|En MLB 2026 con Elo y monto fijo, el peor 5 % de trayectorias perdió en promedio 96,30 de 100 unidades.|Bloques de cinco fechas de la misma temporada. VaR del 95 % de 92,78 unidades.|4D|Simulación|52
+C|Riesgo|En el estrés combinado de MLB 2025, el capital fijo terminó en 102,43 y Kelly fraccionado en 95,28.|Capital inicial de 100. Gasto 3 %, ganancia por acierto reducida 5 %, tasa 25 % y ajuste de tres puntos en probabilidades.|4D|Estrés|50
+D|Dominicana|Reglas contractuales para premios simultáneos y tripleta de Loteka.|Exigir plan fechado, canal y número de selecciones. Mantener las cifras como escenarios.|3F|Inventario|4-6
+D|Brasil|Retorno monetario de Mega-Sena en una fecha concreta.|Faltan precio, reservas, reparto, ventas e identificación de la norma aplicable.|3F|Inventario|7
+D|España|Atribuir los −363,72 EUR exclusivamente a redondeos.|Requiere registro contable de ajustes.|3F|España|2-157
+D|Fiscalidad|Importe final que conservaría un ganador concreto de cualquier país.|Identificar residencia, base, fecha, titularidad, gravámenes y retenciones ya aplicadas.|3F|Fiscalidad|2-13
+D|MLB|Persistencia del rendimiento en 2026 con el mismo proveedor de cuotas que en la búsqueda inicial.|Faltan precios comparables de ESPN BET. DraftKings no resuelve esta hipótesis.|4B|Cobertura|2
+D|Mercados|Existencia de una ventaja rentable vigente y sostenible en los mercados analizados.|Requiere prueba prospectiva independiente y precios ejecutables con costos completos.|3F|Inventario|11-13
+E|Cash WinFall|El ejemplo de 425.640 USD sobre 400.000 implica un 12,8 % de rentabilidad en efectivo.|La división da 6,41 %. Limitar la corrección al cuadro citado.|3C|Auditoría|2
+E|Texas|Cubrir cada código una vez asegura una ganancia en Pick 3 y Daily 4 bajo los pagos base.|El premio solo recupera la mitad del importe total.|3C|Texas|2-3
+E|MLB|Bayes mantuvo ganancias en 2025 al completar los cruces.|Con los 2.430 partidos, el saldo simulado fue −0,321 unidades.|4C|Puente 2025|11
+E|MLB|Elo con factor 20 produjo beneficio en las cuatro temporadas de 2023 a 2026.|Con los precios disponibles solo 2025 dio saldo positivo. No generalizar a otros años.|4C|Ventanas|2-25
+E|Riesgo|Kelly fraccionado redujo la caída máxima en todas las series.|En MLB 2025 con Elo aumentó del 15,67 % al 17,26 %.|4D|Historia|8
+E|NBA|Con 100 unidades y sin crédito se podían financiar todas las jornadas fijas del ensayo NBA.|La regla de financiación se interrumpió después de 131 fechas.|4D|Historia|11

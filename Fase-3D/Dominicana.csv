@@ -1,0 +1,7 @@
+Operador,Modalidad,Fuente,Pagos parciales,Probabilidad,RTP mayor,RTP suma,VE suma,Aciertos por millón
+Loteka,Quiniela,RDQ,"[60, 8, 4]",0.029701,0.718404,0.72,-0.28,29701
+Loteka,Palé,RDP,"[1000, 1000, 100]",0.000594,0.4176,0.42,-0.58,594
+Loteka,Tripleta,RDT,"[100, 100, 100]",0.00177,0.2964,0.3,-0.7,1770
+La Primera,Quiniela,PQ,"[60, 8, 4]",0.029701,0.718404,0.72,-0.28,29701
+La Primera,Palé,PP,"[1000, 100, 100]",0.000594,0.2394,0.24,-0.76,594
+La Primera,Tripleta,PT,"[100, 100, 100]",0.00177,0.2964,0.3,-0.7,1770

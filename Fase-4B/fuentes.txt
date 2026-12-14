@@ -1,0 +1,12 @@
+MLB2022.json https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2022&gameType=R
+MLB2023.json https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2023&gameType=R
+MLB2025.json https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2025&gameType=R
+MLB2026.json https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2026&gameType=R
+NBA2022.csv https://fixturedownload.com/download/nba-2022-UTC.csv
+NBA2023.csv https://fixturedownload.com/download/nba-2023-UTC.csv
+E02425.csv https://www.football-data.co.uk/mmz4281/2425/E0.csv
+E02526.csv https://www.football-data.co.uk/mmz4281/2526/E0.csv
+SP12425.csv https://www.football-data.co.uk/mmz4281/2425/SP1.csv
+SP12526.csv https://www.football-data.co.uk/mmz4281/2526/SP1.csv
+na.zip https://www.kaggle.com/api/v1/datasets/download/archangel0x01/nba-nhl-and-college-basketball-results-and-odds
+ma.zip https://www.kaggle.com/api/v1/datasets/download/archangel0x01/mlb-sportsbook-odds-and-results

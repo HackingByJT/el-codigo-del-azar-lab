@@ -1,0 +1,8 @@
+Ejecute python modelo.py para regenerar el Excel y python informe.py para la edición estática del PDF. Las cifras del texto requieren revisión si se cambian los parámetros. Python 3.12. Los PDF de fuentes son material de consulta.
+Massachusetts
+https://archives.lib.state.ma.us/server/api/core/bitstreams/a61e3a05-b849-41aa-b73b-7b66a5478b44/content
+Texas Lottery
+https://www.texaslottery.com/export/sites/lottery/Documents/DAILY-4-FIGURES-g-4-g-14.pdf
+https://www.texaslottery.com/export/sites/lottery/Documents/PICK-3-FIGURES-g-4-g-9.pdf
+https://www.texaslottery.com/export/sites/lottery/Documents/daily4_fireball_prize_chart.pdf
+https://www.texaslottery.com/export/sites/lottery/Documents/pick3_fireball_prize_chart.pdf

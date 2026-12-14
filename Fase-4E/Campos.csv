@@ -1,0 +1,29 @@
+Fase,Hoja,"Significado de V1, V2, etc."
+3C,Texas,V1 Juego · V2 Costo USD · V3 Probabilidad · V4 Premio USD · V5 VE neto USD · V6 RTP · V7 Margen · V8 Costo total USD · V9 Saldo cobertura USD · V10 Ruina 100 jugadas
+4A,Combinatoria,V1 Juego · V2 Denominador anterior · V3 Denominador réplica
+3F,Brasil,V1 Aciertos · V2 Casos · V3 Probabilidad · V4 Uno entre
+3F,Baloto,V1 Categoría · V2 Principales · V3 Superbalota · V4 Casos · V5 Probabilidad · V6 Fracción de ingresos
+3F,RD,V1 Producto · V2 Plan DOP · V3 RTP suma o único · V4 RTP solo mayor · V5 Fuente · V6 Limitación
+3D,Cash Five,V1 Ganadores máximos · V2 Pago por máximo · V3 RTP efectivo · V4 Probabilidad gratis · V5 RTP recursivo · V6 RTP nominal
+3C,Auditoría,V1 Método · V2 Desembolso USD · V3 Cobro USD · V4 Resultado USD · V5 ROI
+4A,Texas,V1 Juego · V2 Sorteos · V3 Pares · V4 Repetidos · V5 Con duplicados · V6 Media · V7 Varianza
+4A,Inferencia,V1 Juego · V2 Horario · V3 Posición · V4 Prueba · V5 p original · V6 p réplica · V7 Holm original · V8 Holm réplica · V9 Error absoluto
+3B,Pruebas,V1 Juego · V2 Horario · V3 Posición · V4 Prueba · V5 N · V6 Estadístico · V7 p sin ajustar · V8 p Holm · V9 Señal
+3F,España,V1 Fecha · V2 Ventas · V3 Fondo · V4 Adjudicado · V5 Bote inicio · V6 Bote siguiente · V7 Variación · V8 Desvío reintegro · V9 Residuo · V10 Impuesto ilustrativo · V11 Neto ilustrativo
+3E,Finanzas,"V1 Liga · V2 Modelo · V3 Jugadas · V4 ROI bruto · V5 ROI neto · V6 Capital Kelly · V7 Caída Kelly · V8 Toca 50 · V9 Toca cero · V10 P2,5 final · V11 P97,5 final"
+4B,Precisión,V1 Serie · V2 Modelo · V3 Log total · V4 Log con cuotas · V5 Acierto con cuotas · V6 Brier
+4C,Cobertura,V1 Año · V2 Ajuste · V3 Prueba · V4 Con cuota · V5 Sin cuota · V6 Local con cuota · V7 Local sin cuota · V8 Proveedor
+4C,Temporal,V1 Año · V2 Corte · V3 Alterados · V4 Cambio previo · V5 Cambio posterior N
+4A,Catálogo,V1 Tabla · V2 Antes · V3 Después · V4 Encabezados
+4A,Cash WinFall,V1 Boletos · V2 Media teórica · V3 Media nueva · V4 Error estándar · V5 Desvío en errores · V6 Riesgo previo · V7 Riesgo nuevo
+4D,WinFall,V1 Boletos · V2 Costo extra · V3 Tasa · V4 Media USD · V5 Error estándar · V6 Mediana USD · V7 P pérdida · V8 P perder 200k · V9 VaR 95 · V10 CVaR 95 · V11 VaR 99 · V12 CVaR 99 · V13 Media ajustada USD · V14 EE ajustado
+3F,Fiscalidad,V1 Jurisdicción · V2 Moneda · V3 Importe supuesto · V4 Deducción · V5 Tras deducción · V6 Fuente · V7 Alcance
+4C,Puente 2025,V1 Modelo · V2 Paso · V3 Partidos · V4 Selecciones · V5 Saldo · V6 ROI
+4C,Familia,V1 Serie · V2 Modelo · V3 Umbral · V4 N · V5 ROI · V6 EE 1 · V7 Z 1 · V8 p simple 1 · V9 Holm 1 · V10 p máximo 1 · V11 EE 2 · V12 Z 2 · V13 p simple 2 · V14 Holm 2 · V15 p máximo 2
+4B,Retorno,V1 Serie · V2 Modelo · V3 N · V4 ROI bruto · V5 ROI neto · V6 ROI costo 3% · V7 IC bajo · V8 IC alto · V9 p unilateral · V10 p Holm · V11 Semanas · V12 Saldo
+4D,Historia,V1 Serie · V2 Modelo · V3 Jugadas · V4 Fechas · V5 ROI sin límite · V6 DE por jugada · V7 Final fijo · V8 Caída fija · V9 Racha fechas · V10 Final Kelly · V11 Caída Kelly · V12 Exposición máx. · V13 Fechas financiadas · V14 Jugadas financiadas · V15 Mínimo fijo
+4D,Simulación,V1 Serie · V2 Modelo · V3 Bloque · V4 Método · V5 Media final · V6 Mediana final · V7 DE final · V8 P pérdida · V9 P tocar 50 · V10 P interrupción · V11 Caída mediana · V12 Caída P95 · V13 VaR 95 · V14 CVaR 95 · V15 VaR 99 · V16 CVaR 99
+4D,Estrés,V1 Serie · V2 Modelo · V3 Escenario · V4 ROI teórico sin límite · V5 Final fijo · V6 Final Kelly · V7 Caída Kelly previa · V8 Fracción media
+3F,Inventario,V1 Área · V2 Estado · V3 Conclusión o dato requerido
+4B,Cobertura,V1 Serie · V2 Ajuste · V3 Prueba · V4 Con cuotas · V5 Sin cruce · V6 Fin ajuste · V7 Inicio prueba · V8 Fin prueba · V9 Reanudados diferidos
+4C,Ventanas,V1 Año · V2 Modelo · V3 Parámetro · V4 N · V5 ROI · V6 Saldo · V7 Pérdida total · V8 Con cuota · V9 Sin cuota

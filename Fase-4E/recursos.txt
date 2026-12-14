@@ -1,0 +1,12 @@
+Mapa|Frecuencias por posición y horario|3A|Mapas-3A.pdf|1–2|10|Incluir la escala y el período común.
+Mapa|Variación anual de dígitos|3A|Mapas-3A.pdf|3–4|10|Indicar años parciales.
+Tabla|Resultados antes y después de Holm|3B|Informe-3B.pdf|1|12|Explicar las 180 comparaciones.
+Caso|Cash WinFall y el reparto de 2010|3C|fuentes/WinFall.pdf|4–5|09|Citar el original y redactar el análisis propio.
+Tabla|Efecto del número de boletos|3C|Informe-3C.pdf|3|21|Rotular como simulación.
+Tabla|Diferencias de palé|3D|Informe-3D.pdf|2|25|Condicionar la suma de premios.
+Caso|Conciliación de La Primitiva|3F|Informe-3F.pdf|3|15|Conservar el residuo.
+Caso|Cambio de operador en MLB|4B|Informe-4B.pdf|1|31|Separar réplica de confirmación.
+Tabla|Reconstrucción de los 38 partidos|4C|Informe-4C.pdf|2|29|Citar la serie completa.
+Gráfico|Capital fijo frente a variable|4D|Informe-4D.pdf|2|45|Identificar la interrupción en NBA.
+Tabla|Pérdidas extremas|4D|Informe-4D.pdf|3|33|Expresar las pérdidas en unidades.
+Gráfico|Rentabilidad original y corregida|4E|Informe-4E.pdf|2|28|Mostrar el cero y el cambio de cobertura.

@@ -1,0 +1,14 @@
+Juego,Matriz,Uno entre,Moneda,Costo,RTP parcial,Fuente,Alcance
+Powerball,5/69 + 1/26,292201338,USD,2,0.1599343258311843,PB / PBTX,Texas sin Power Play. Bote compartido en efectivo aparte.
+Mega Millions,5/70 + 1/24,290472336,USD,5,0.2236949820928903,MM,"Multiplicador medio 3 según ponderación 15, 10, 4, 2, 1 sobre 32. Bote aparte."
+Texas Two Step,4/35 + 1/35,1832600,USD,1,0.1545263559969443,TS / TexasTwoStep,Solo garantizados. Resto según reparto.
+Lotto Texas,6/54,25827165,USD,1,0.04018094901240613,LT / LottoTexas,Solo tres aciertos. Sin Extra!
+Cash Five,5/35,324632,USD,1,0.4397286773947116,CS / CashFive,Máximo en efectivo sin reinversión. Ver escenarios.
+EuroMillions,5/50 + 2/12,139838160,EUR,2.5,,FR,Francia. Incluye My Million. Bote compartido.
+Eurojackpot,5/50 + 2/12,139838160,EUR,2,,EJ,Alemania. Más comisión. Tope de 120 millones y excedente a categorías inferiores.
+La Primitiva,6/49 + 1/10,139838160,EUR,1,,ES / ES2,Especial con reintegro. Matriz inferida del historial. Complementario fuera del cálculo.
+Mega-Sena,6/60,50063860,BRL,,,BR4,Provisional. Historial secundario. Precio y distribución pendientes.
+Melate,6/56,32468436,MXN,15,0.2340383314634147,MX,Adicional extraído sin reposición. Solo categorías 6 a 9. Bolsa acumulable.
+Baloto,5/43 + 1/16,15401568,COP,,,COj,Sin Revancha. Falta plan completo y precio base validado.
+Lotto Loteka,6/38,2760681,DOP,30,0.2414863095977647,RDL,"Solo componente de 20 millones sin acumulado, suponiendo pago íntegro."
+LEIDSA Loto Pool,5/31,169911,DOP,20,,LD,Premios de 3 a 5. Falta tabla de pagos.

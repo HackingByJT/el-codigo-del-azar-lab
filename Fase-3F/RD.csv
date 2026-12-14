@@ -1,0 +1,13 @@
+Producto,Plan DOP,RTP suma o único,RTP solo mayor,Fuente,Limitación
+Nacional quiniela,60 / 8 / 4,0.72,0.718404,rd15,"Referencia de banca, sin plan oficial"
+Real quiniela,60 / 8 / 4,0.72,0.718404,rd20,Secundaria. Falta palé y tripleta
+La Suerte ambos turnos,60 / 8 / 4,0.72,0.718404,rd19 y rd21,Secundaria. Segundo turno descrito como tarde
+La Suerte palé,1000 / 1000 / 100,0.42,0.4176,rd19 y rd21,Dos números distintos
+La Suerte tripleta,20000 / 100,0.3,0.2964,rd19 y rd21,Tres distintos. Suma por par hipotética
+LEIDSA Loto Pool,1 millón / 5000 / 50,0.5333674688513398,,LD y rd13,Solo matriz y precio oficiales. Supone pago íntegro
+Loteka quiniela,60 / 8 / 4,0.72,0.718404,RDQ,Simultaneidad sin confirmar
+Loteka palé,1000 / 1000 / 100,0.42,0.4176,RDP,Simultaneidad sin confirmar
+Loteka tripleta,20000 / 100,0.3,0.2964,RDT,Texto contradictorio. Modelo provisional
+La Primera quiniela,60 / 8 / 4,0.72,0.718404,PQ,Simultaneidad sin confirmar
+La Primera palé,1000 / 100 / 100,0.24,0.2394,PP,Simultaneidad sin confirmar
+La Primera tripleta,20000 / 100,0.3,0.2964,PT,Simultaneidad sin confirmar

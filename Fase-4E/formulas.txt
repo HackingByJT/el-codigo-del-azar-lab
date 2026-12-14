@@ -1,0 +1,21 @@
+Frecuencia relativa|nᵢ/N|N cuenta posiciones o sorteos según el evento.|10
+Espera geométrica|P(T=k)=(1−p)^(k−1) p|Ensayos independientes con p constante.|11
+Uniformidad|χ²=Σ(O−E)²/E|Comparar con grados de libertad adecuados.|12
+Holm|p*ᵢ=min(1,maxⱼ≤ᵢ[(m−j+1)pⱼ])|Ordenar primero los valores p de menor a mayor.|12
+Combinaciones|C(n,k)=n!/[k!(n−k)!]|Sin orden ni reposición.|03
+Aciertos|P(X=j)=C(k,j)C(n−k,k−j)/C(n,k)|Selección y extracción de k números entre n.|05
+Valor esperado|VE=ΣpᵢGᵢ−C|Cobro bruto G y costo total C en la misma moneda.|01
+Retorno bruto|RTP=E[G]/precio|No confundir con saldo neto.|24
+Canje sucesivo|V=E+qV|E excluye jugadas gratuitas. q menor que uno.|08
+Rentabilidad|ROI=(cobros−desembolso−gastos)/desembolso|Declarar denominador y costos.|09
+Reparto|Pago=base+fondo de categoría/ganadores|Solo si hay ganadores y se activa la regla.|21
+Gravamen ilustrativo|t × max(0,premio−exención)|Aplicar únicamente al régimen correspondiente.|27
+Conciliación|Residuo=fondo−adjudicado−variación del bote−desvío de reintegros|Usar saldos contiguos.|15
+Cuota normalizada|pᵢ=(1/oᵢ)/Σ(1/oⱼ)|Cuotas decimales de resultados exhaustivos.|17
+Pérdida logarítmica|−Σ ln(p del resultado real)/N|Cuanto menor, mejor en la misma muestra.|17
+Elo|R nuevo=R anterior+K(resultado−expectativa)|La expectativa incluye ventaja local.|44
+Bayes por bandas|(éxitos+α)/(casos+2α)|Mercado binario, α positiva por clase.|29
+Máximo estandarizado|maxᵢ(ROIᵢ/EEᵢ)|Remuestrear por bloques comunes para la familia.|30
+Caída máxima|maxₜ(1−capitalₜ/máximo previo incluido t)|Incluir el capital inicial.|45
+Kelly del ensayo|min(0,01,max(0,0,25(po−1−c)/(o−1−c)))|p estimada, o decimal y c gasto unitario. Denominador positivo.|34
+VaR y CVaR|Umbral y media de la peor cola de pérdidas|Usar la misma cola y horizonte.|33

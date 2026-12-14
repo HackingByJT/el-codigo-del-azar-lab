@@ -1,0 +1,3 @@
+4C · Auditoría retrospectiva. Se conocen los hallazgos de 4A y 4B.
+Una familia de 68 variantes de 4A con coste fijo del 1 %. Alternativa de ROI positivo. Multiplicadores normales compartidos por semana, contraste del máximo estandarizado y ajuste Holm. Sensibilidad por bloques de dos semanas. Sin búsqueda de un nuevo filtro.
+MLB 2023 a 2026, ventana móvil de una temporada anterior. Elo y Bayes al 15 %. Variar K entre 10, 20 y 30 y la pseudocuenta entre 0,5, 1 y 2 por clase. Todos los resultados se informan, sin elegir ganador. Comprobar reanudaciones, perturbación futura, cobertura, ausencias y estabilidad. No inferir causalidad ni replicación prospectiva.
